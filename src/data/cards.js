@@ -120,8 +120,8 @@ export const CARDS_DATA = [
     subtitle: "Temple door intro · Kerala Sadya & Muhurtham",
     type: "HINDU WEDDING",
     category: ["hindu", "wedding"],
-    tier: "Scroll Animation",
-    price: "2,500",
+    tier: "Static Design",
+    price: "1,000",
     url: "https://hindu-wedding-ten.vercel.app/",
     thumbnail: "/thumbnails/karthik-devika.jpg",
   }
