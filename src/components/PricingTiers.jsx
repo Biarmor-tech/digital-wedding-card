@@ -96,11 +96,7 @@ export default function PricingTiers() {
                 href={getWhatsAppLink(pkg.title, pkg.price)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`w-full py-2.5 px-3 rounded-md text-xs font-sans font-medium tracking-[0.15em] uppercase flex items-center justify-center gap-1.5 transition-colors shadow-xs active:scale-98 ${
-                  pkg.highlight 
-                    ? 'bg-[#434839] hover:bg-[#34382c] text-[#f6f4ee]' 
-                    : 'bg-[#f0ede5] hover:bg-[#e5e1d7] text-[#252523] border border-[#e2ded4]'
-                }`}
+                className="w-full py-2.5 px-3 rounded-md text-xs font-sans font-medium tracking-[0.15em] uppercase flex items-center justify-center gap-1.5 transition-colors shadow-xs active:scale-98 bg-[#434839] hover:bg-[#34382c] text-[#f6f4ee]"
               >
                 <MessageCircle className="w-3.5 h-3.5 fill-current shrink-0" />
                 <span>Order on WhatsApp</span>
