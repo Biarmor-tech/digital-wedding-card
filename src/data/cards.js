@@ -9,6 +9,7 @@ export const CATEGORIES = [
   { id: "engagement", label: "Engagement" },
   { id: "nikkah", label: "Nikkah / Islamic" },
   { id: "christian", label: "Church / Christian" },
+  { id: "hindu", label: "Hindu / Traditional" },
   { id: "destination", label: "Destination" },
   { id: "minimal", label: "Modern Minimal" },
 ];
@@ -112,6 +113,17 @@ export const CARDS_DATA = [
     price: "1,000",
     url: "https://wedding-invitaion1.vercel.app/",
     thumbnail: "/thumbnails/royale.jpg",
+  },
+  {
+    id: "karthik-devika",
+    title: "Karthik & Devika",
+    subtitle: "Temple door intro · Kerala Sadya & Muhurtham",
+    type: "HINDU WEDDING",
+    category: ["hindu", "wedding"],
+    tier: "Scroll Animation",
+    price: "2,500",
+    url: "https://hindu-wedding-ten.vercel.app/",
+    thumbnail: "/thumbnails/karthik-devika.jpg",
   }
 ];
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Menu, X, MessageCircle } from 'lucide-react';
-import { WHATSAPP_NUMBER } from '../data/cards';
+import { CARDS_DATA, WHATSAPP_NUMBER } from '../data/cards';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -42,7 +42,7 @@ export default function Navbar() {
               className="py-1.5 border-b border-[#ece8dd] flex items-center justify-between hover:text-[#935d48] transition-colors"
             >
               <span>Invitation Catalogue</span>
-              <span className="text-xs font-sans text-[#686762] bg-[#ece8dd] px-2.5 py-0.5 rounded-full">9 Designs</span>
+              <span className="text-xs font-sans text-[#686762] bg-[#ece8dd] px-2.5 py-0.5 rounded-full">{CARDS_DATA.length} Designs</span>
             </a>
             <a 
               href="#packages" 
